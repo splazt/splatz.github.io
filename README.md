@@ -18,8 +18,7 @@ scrape/                                one-off Squarespace migration scripts (ke
 
 ## Updating exhibitions
 
-- **Home page “Recent exhibitions”**: edit `src/data/exhibitions.ts` (newest first; the home page shows the first 5).
-- **Full CV**: edit `src/content/pages/about.md` (section with `id="exhibitions"`).
+- **CV** (About page only — the home page shows work, not exhibitions): edit `src/content/pages/about.md` (section with `id="exhibitions"`).
 
 ## Adding a project
 
