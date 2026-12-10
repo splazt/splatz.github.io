@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectGrid from '../components/ProjectGrid.astro';
+import FilterNav from '../components/FilterNav.astro';
+import { allProjects } from '../lib/projects';
+import { CATEGORIES } from '../lib/url';
+import { t, categoryLabel, type Lang } from '../lib/i18n';
+/** All projects, or only one category when `cat` is given. */
+interface Props { lang: Lang; cat?: string }
+const { lang, cat } = Astro.props;
+const all = await allProjects();
+const counts = Object.fromEntries(CATEGORIES.map((c) => [c, all.filter((p) => p.data.categories.includes(c)).length]));
+const projects = cat ? all.filter((p) => p.data.categories.includes(cat as any)) : all;
+---
+<Base title={cat ? categoryLabel(cat, lang) : t(lang).nav.projects} current="projects" lang={lang}>
+  <h1 class="page-title">{t(lang).nav.projects}</h1>
+  <FilterNav active={cat} counts={counts} total={all.length} lang={lang} />
+  <ProjectGrid projects={projects} lang={lang} />
+</Base>

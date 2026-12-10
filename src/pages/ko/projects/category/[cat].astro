@@ -1,0 +1,7 @@
+---
+import Projects from '../../../../views/Projects.astro';
+import { CATEGORIES } from '../../../../lib/url';
+// Same URLs as the old Squarespace site: /projects/category/Art etc.
+export const getStaticPaths = () => CATEGORIES.map((cat) => ({ params: { cat } }));
+---
+<Projects lang="ko" cat={Astro.params.cat} />

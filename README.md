@@ -10,13 +10,31 @@ src/content/projects/<slug>/cover.webp card / social image (Astro resizes it at 
 src/content/pages/about.md             About page
 public/images/<slug>/                  images used inside project bodies
 public/files/                          PDFs (papers, portfolio)
+src/content/projects/<slug>/index.ko.md optional Korean version of a project (see "Korean pages")
+src/content/pages/about.ko.md          optional Korean About page
+src/views/                             page bodies, shared by both languages
 src/pages/                             routes: / , /projects, /projects/category/<Cat>, /projects/<permalink>, /archive, /about, /search
+src/pages/ko/                          the same routes in Korean under /ko/
+src/lib/i18n.ts                        UI strings (nav, labels, categories) in English and Korean
 src/styles/global.css                  all styling
 .github/workflows/deploy.yml           build + deploy to GitHub Pages on every push to main
 scrape/                                one-off Squarespace migration scripts (kept for reference)
 ```
 
 Backlog: `tasks.md`. Working notes for Claude: `CLAUDE.md`.
+
+## Korean pages (KR / EN)
+
+English stays at the old URLs; every page also exists in Korean under `/ko/…`. The KR / EN
+switch in the header links each page to its counterpart.
+
+- Menu, labels and category names: `src/lib/i18n.ts`.
+- To translate a project, add `index.ko.md` next to its `index.md`. Copy the body and replace the text;
+  keep image paths as they are. Frontmatter takes only `title` and `excerpt` (both optional, falling back to English);
+  date, categories, cover and featured order come from `index.md`.
+- About page: add `src/content/pages/about.ko.md` (frontmatter `title`).
+- Until a Korean file exists, the `/ko/` page shows the English text with a note:
+  “이 페이지는 아직 영어로만 제공됩니다.”
 
 ## Updating exhibitions
 

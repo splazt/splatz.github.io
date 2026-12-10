@@ -1,9 +1,10 @@
 ---
 import ProjectCard from './ProjectCard.astro';
 import type { Project } from '../lib/projects';
-interface Props { projects: Project[] }
-const { projects } = Astro.props;
+import type { Lang } from '../lib/i18n';
+interface Props { projects: Project[]; lang: Lang }
+const { projects, lang } = Astro.props;
 ---
 <div class="grid">
-  {projects.map((p, i) => <ProjectCard project={p} eager={i < 3} />)}
+  {projects.map((p, i) => <ProjectCard project={p} eager={i < 3} lang={lang} />)}
 </div>

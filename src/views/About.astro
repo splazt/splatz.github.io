@@ -1,0 +1,20 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { t, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+// Korean: src/content/pages/about.ko.md if it exists, otherwise the English page with a note.
+const ko = lang === 'ko' ? await getEntry('pages', 'about.ko') : undefined;
+const entry = ko ?? (await getEntry('pages', 'about'));
+if (!entry) throw new Error('src/content/pages/about.md is missing');
+const fallback = lang === 'ko' && !ko;
+const { Content } = await render(entry);
+---
+<Base title={t(lang).nav.about} current="about" lang={lang}>
+  <article class="prose about" data-pagefind-body>
+    <h1 class="page-title">{t(lang).nav.about}</h1>
+    {fallback && <p class="lang-note">{t(lang).onlyInOther}</p>}
+    <div lang={fallback ? 'en' : undefined}><Content /></div>
+  </article>
+</Base>

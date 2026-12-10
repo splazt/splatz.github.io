@@ -1,0 +1,7 @@
+---
+# Korean version. Date, categories, cover and featured order come from index.md.
+title: "정보 탐색을 위한 멀티스크린 인터랙션"
+excerpt: "대학원 연구 프로젝트를 효율적으로 둘러보고 내용을 탐색할 수 있도록, KAIST 문화기술대학원 건물 중앙 복도에 놓일 제스처 기반 멀티 디스플레이 시스템을 디자인하고 제작했다."
+---
+
+<div class="sq-row"><div class="sq-col sq-pad" style="--span:3"></div><div class="sq-col" style="--span:6"><div class="text"><p class="ta-center">2014</p><p>장성아, S. Kim - 인터랙션 디자인 및 개발<br/>장성아, J. Ahn, R. Kim - 그래픽 디자인</p></div></div><div class="sq-col sq-pad" style="--span:3"></div></div><div class="gallery gallery-grid" style="--cols:2"><figure><img src="/images/multiscreen/5o3bg4vcz91fjcksu4x2-img_3736.webp" alt="" loading="lazy" decoding="async" width="2000" height="1500"></figure><figure><img src="/images/multiscreen/r3gtck8pkko0in7mfpc1-multiscreen_3.webp" alt="" loading="lazy" decoding="async" width="461" height="346"></figure><figure><img src="/images/multiscreen/xqqg2ddwzdkq40g5k6gu-multiscreen_2.webp" alt="" loading="lazy" decoding="async" width="358" height="196"></figure><figure><img src="/images/multiscreen/v2sv8lx0l8fkybysgwp5-img_3742.webp" alt="" loading="lazy" decoding="async" width="2000" height="1500"></figure></div><div class="text"><p>대학원 연구 프로젝트를 효율적으로 둘러보고 내용을 탐색할 수 있도록, KAIST 문화기술대학원 건물 중앙 복도에 놓일 제스처 기반 멀티 디스플레이 시스템을 디자인하고 제작했다.</p></div><figure><img src="/images/multiscreen/21fsgsuu0xe6kw35ftdw-spacedesign1.webp" alt="" loading="lazy" decoding="async" width="1920" height="1080"></figure><div class="text"><p>두 번째 프로토타입 개발을 위해 제안한 비주얼 디자인</p></div>

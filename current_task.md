@@ -2,7 +2,10 @@
 
 _Updated 2026-12-10._
 
-**Task:** Set up CLAUDE.md and working-notes files.
-**Status:** done (committed and pushed to `draft`).
+**Task:** none in progress.
 
-**Next up (pick from `tasks.md`):** merge `draft` → `main`; get the repo renamed to `splazt.github.io`.
+Last finished: Korean texts for every page (see `state.md`, 2026-12-10).
+
+Bilingual work committed and pushed to `draft`.
+
+**Next up (suggested):** merge `draft` → `main`. Open follow-ups are in `tasks.md` (Design + SEO).

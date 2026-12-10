@@ -2,28 +2,35 @@
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import '../styles/global.css';
 import { url } from '../lib/url';
+import { t, href, splitPath, type Lang } from '../lib/i18n';
 
 interface Props {
   title?: string;
   description?: string;
   image?: string;
   current?: 'featured' | 'projects' | 'archive' | 'about' | 'search';
+  /** Defaults to the language of the URL (/ko/… = Korean). */
+  lang?: Lang;
 }
 const SITE = "Sung's Grotto";
-const { title, description = 'Art, research and design by Sung-A Jang — immersive media, interactive sculpture, bio-art and data visualization.', image, current } = Astro.props;
+const { path, lang: urlLang } = splitPath(Astro.url.pathname);
+const { title, image, current, lang = urlLang } = Astro.props;
+const s = t(lang);
+const description = Astro.props.description || s.description;
 const fullTitle = title ? `${title} — ${SITE}` : SITE;
 // Test deploys (e.g. blhuillier/cronopioz) are hidden from search engines; see deploy.yml.
 const noindex = import.meta.env.PUBLIC_NOINDEX === 'true';
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const alternates = { en: new URL(href(path, 'en'), Astro.site), ko: new URL(href(path, 'ko'), Astro.site) };
 const nav = [
-  { key: 'featured', href: '/', label: 'Featured' },
-  { key: 'projects', href: '/projects', label: 'Projects' },
-  { key: 'archive', href: '/archive', label: 'Archive' },
-  { key: 'about', href: '/about', label: 'About' },
+  { key: 'featured', href: '/' },
+  { key: 'projects', href: '/projects' },
+  { key: 'archive', href: '/archive' },
+  { key: 'about', href: '/about' },
 ] as const;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -31,33 +38,41 @@ const nav = [
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={alternates.en} />
+    <link rel="alternate" hreflang="ko" href={alternates.ko} />
+    <link rel="alternate" hreflang="x-default" href={alternates.en} />
     <link rel="sitemap" href={url('/sitemap.xml')} />
     <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'ko' ? 'ko_KR' : 'en_US'} />
     {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
     <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">{s.skip}</a>
     <header class="site-header">
-      <a class="brand" href={url('/')}>Sung’s Grotto</a>
-      <nav aria-label="Main">
+      <a class="brand" href={href('/', lang)}>Sung’s Grotto</a>
+      <nav aria-label={s.mainNav}>
         {nav.map((n) => (
-          <a href={url(n.href)} aria-current={current === n.key ? 'page' : undefined}>{n.label}</a>
+          <a href={href(n.href, lang)} aria-current={current === n.key ? 'page' : undefined}>{s.nav[n.key]}</a>
         ))}
-        <a href={url('/search')} aria-current={current === 'search' ? 'page' : undefined} aria-label="Search">
+        <a href={href('/search', lang)} aria-current={current === 'search' ? 'page' : undefined} aria-label={s.nav.search}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </a>
+        <span class="lang-switch" role="group" aria-label={s.langLabel}>
+          <a href={href(path, 'ko')} hreflang="ko" lang="ko" aria-current={lang === 'ko' ? 'true' : undefined} aria-label="한국어">KR</a>
+          <a href={href(path, 'en')} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined} aria-label="English">EN</a>
+        </span>
       </nav>
     </header>
     <main id="main">
       <slot />
     </main>
     <footer class="site-footer">
-      <span>© {new Date().getFullYear()} Sung-A Jang</span>
+      <span>© {new Date().getFullYear()} {lang === 'ko' ? '장성아' : 'Sung-A Jang'}</span>
       <a href="mailto:sung@cronopioz.com">sung@cronopioz.com</a>
     </footer>
   </body>

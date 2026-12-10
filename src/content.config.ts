@@ -21,9 +21,20 @@ const projects = defineCollection({
     }),
 });
 
+// Optional Korean version of a project: src/content/projects/<slug>/index.ko.md.
+// Date, categories, cover etc. come from the English index.md; only text is overridden.
+const projectsKo = defineCollection({
+  loader: glob({ pattern: '*/index.ko.md', base: './src/content/projects', generateId: ({ entry }) => entry.split('/')[0] }),
+  schema: z.object({
+    title: z.string().optional(),
+    excerpt: z.string().optional(),
+  }),
+});
+
+// about.md (English) and about.ko.md (Korean, optional).
 const pages = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/pages' }),
+  loader: glob({ pattern: '*.md', base: './src/content/pages', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
   schema: z.object({ title: z.string() }),
 });
 
-export const collections = { projects, pages };
+export const collections = { projects, projectsKo, pages };

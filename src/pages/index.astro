@@ -1,10 +1,4 @@
 ---
-import Base from '../layouts/Base.astro';
-import ProjectGrid from '../components/ProjectGrid.astro';
-import { featuredProjects } from '../lib/projects';
-const projects = await featuredProjects();
+import Home from '../views/Home.astro';
 ---
-<Base current="featured">
-  <h1 class="visually-hidden">Sung’s Grotto — selected work</h1>
-  <ProjectGrid projects={projects} />
-</Base>
+<Home lang="en" />

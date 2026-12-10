@@ -39,13 +39,23 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - [ ] `public/files/02__.pdf` is a 2016 ARKO policy report — keep or remove?
 - [ ] Drop the draft pages `home2-1`, `new-cover-page-1`, `projects-1` from consideration (not migrated).
 
+## SEO
+
+- [ ] Make the site discoverable under the various (mis)spellings of her name. The site uses **Sung-A Jang** / **장성아**; also cover e.g. Sung A Jang, SungA Jang, Sung-Ah Jang, Sungah Jang, Seong-A Jang, Seonga Jang, Jang Sung-A, Jang Sunga, Chang Sung-A (in `<title>`/meta description, schema.org `Person` JSON-LD with `alternateName`, About page text).
+- [ ] Keep her distinguishable from **Sung Jang** (a different person): always use the full name, add `sameAs` links (Instagram, CV, etc.) in the JSON-LD, and don't use "Sung Jang" alone anywhere.
+
 ## Housekeeping
 
 - [ ] Delete `_to_delete/` (leftovers, git-ignored).
 
 ## Design
 
-- [ ] Add Korean content (font stack is ready: Pretendard + per-OS Korean fallbacks, `word-break: keep-all`).
+- [x] Bilingual structure: KR / EN switch, Korean pages under `/ko/`, hreflang + sitemap (2026-12-10).
+- [x] Korean texts: About page (`about.ko.md`) and each project (`index.ko.md`) (2026-12-10).
+- [ ] Fix the event name "2011 과학창의 연차대회" (Maemying KO) / "과학창의 컨퍼런스" (About KO); Sung knows the real name.
+- [ ] English pages still say "Sheraton Grande Walkerhill" (Maemying + About ×2); change to W Seoul Walkerhill if that was the venue, as on the KO pages.
+- [ ] Graphic for Average Dissertation Length says "Digital Convervancy" (should be Conservancy); fix in the image if wanted.
+- [ ] Korean UI labels: 리서치 → 연구 done. Still to decide: nav "소개" (Claude suggests 프로필; 어바웃 looks awkward).
 
 ## Done (milestones)
 
@@ -53,3 +63,5 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - 2026-12-10 — The Latent Room project + Yeonsinnae residency added.
 - 2026-12-10 — Pretendard sans replaces serif; home opens straight on featured work (no intro text, no exhibitions); exhibitions live only in the About CV. Pushed to `draft`.
 - 2026-12-10 — CLAUDE.md + working-notes files (state, tasks, current_state, current_task).
+- 2026-12-10 — Bilingual site: KR / EN switch, Korean routes under `/ko/` with English fallback; The Latent Room split into EN + KO.
+- 2026-12-10 — Korean texts for all 48 projects + About; open terms reviewed with Sung.

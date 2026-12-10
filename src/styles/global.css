@@ -63,6 +63,10 @@ a:hover { color: var(--accent); }
 .site-header nav a { text-decoration: none; color: var(--muted); padding: 4px 0; border-bottom: 1px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--fg); border-bottom-color: var(--fg); }
 .site-header nav svg { display: block; }
+.site-header nav .lang-switch { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; letter-spacing: 0.06em; }
+.site-header nav .lang-switch a + a::before { content: "/"; margin-right: 6px; color: var(--line); }
+.site-header nav .lang-switch a[aria-current] { color: var(--fg); border-bottom-color: transparent; font-weight: 600; }
+.lang-note { margin: 16px auto 0; max-width: var(--prose); font-size: 0.85rem; color: var(--muted); text-align: center; }
 .site-footer {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
   padding-top: 40px; padding-bottom: 48px; margin-top: 80px;

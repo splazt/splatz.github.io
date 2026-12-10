@@ -1,21 +1,22 @@
 ---
 import { Image } from 'astro:assets';
-import { url, CATEGORY_LABEL } from '../lib/url';
-import { projectPath, type Project } from '../lib/projects';
+import { href, categoryLabel, type Lang } from '../lib/i18n';
+import { projectPath, projectText, type Project } from '../lib/projects';
 
-interface Props { project: Project; eager?: boolean }
-const { project, eager = false } = Astro.props;
-const { title, cover, categories, date } = project.data;
+interface Props { project: Project; eager?: boolean; lang: Lang }
+const { project, eager = false, lang } = Astro.props;
+const { cover, categories, date } = project.data;
+const { title } = await projectText(project, lang);
 ---
 <article class="card">
-  <a href={url(projectPath(project))}>
+  <a href={href(projectPath(project), lang)}>
     <div class="card-media">
       {cover
         ? <Image src={cover} alt="" widths={[400, 700, 1000]} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" loading={eager ? 'eager' : 'lazy'} />
         : <div class="card-placeholder" aria-hidden="true">{title.slice(0, 1)}</div>}
     </div>
     <div class="card-meta">
-      <span class="cats">{categories.map((c) => CATEGORY_LABEL[c] ?? c).join(' · ')}</span>
+      <span class="cats">{categories.map((c) => categoryLabel(c, lang)).join(' · ')}</span>
       <span class="year">{date.getUTCFullYear()}</span>
     </div>
     <h3>{title}</h3>

@@ -1,0 +1,6 @@
+---
+import ProjectView from '../../../views/Project.astro';
+import { projectStaticPaths } from '../../../lib/projects';
+export const getStaticPaths = projectStaticPaths;
+---
+<ProjectView lang="ko" {...Astro.props} />

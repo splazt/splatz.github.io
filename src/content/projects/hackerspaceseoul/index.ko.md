@@ -1,0 +1,7 @@
+---
+# Korean version. Date, categories, cover and featured order come from index.md.
+title: "해커스페이스 서울"
+excerpt: "2011 - 2013 / COO 겸 재무 담당. 해커스페이스 서울(HSS)은 기술·예술 교육과 자원, 창작 기회를 제공하는 오픈소스 커뮤니티 공간이다."
+---
+
+<div class="text"><p class="ta-center">2011 - 2013 / COO 겸 재무 담당</p></div><figure><img src="/images/hackerspaceseoul/ih0jfk30pumojs9azvus-p1_page_32_image_0001.webp" alt="" loading="lazy" decoding="async" width="2000" height="1290"></figure><div class="text"><p><strong>해커스페이스 서울(HSS)</strong>은 기술·예술 교육과 자원, 창작 기회를 제공하는 오픈소스 커뮤니티 공간이다. 평소라면 접근하기 어려운 자원을 누구에게나 열어 두어, 온갖 엉뚱한 아이디어와 장치를 마음껏 만지작거리고 실험할 수 있는 도구와 창작의 자유를 준다. 관습에서 벗어난 생각을 북돋우고 창업 정신을 키우는 분위기다. 예를 들어 오픈크리에이터즈는 HSS를 발판 삼아 아이디어를 실물로 구현하고 3D 프린터 사업을 시작했다.</p></div><div class="gallery gallery-grid" style="--cols:2"><figure><img src="/images/hackerspaceseoul/rlb32rqmuc95afil94p6-p1_page_33_image_0001.webp" alt="" loading="lazy" decoding="async" width="2000" height="1167"></figure><figure><img src="/images/hackerspaceseoul/131ab2ckss4cemg432gs-img_0494.webp" alt="" loading="lazy" decoding="async" width="1920" height="1080"></figure></div><div class="text"><p>해커스페이스 서울은 해를 거듭하며 더 단단한 조직이자 힘으로 성장했고, 그 중심에서 함께했다는 것이 자랑스럽다. HSS의 내부 자원과 대외 활동도 커졌다. 한국과학창의재단(KOFAC)과 서울문화재단(SFAC)의 지원금도 받았다. 워크숍과 공개 행사를 꾸준히 열면서 회원도 계속 늘고 있다. 현재 HSS는 을지로에 자리하고 있으며, 다양한 공구와 하드웨어, 소프트웨어, 장비를 갖추고 모두 일반에 개방한다.</p></div><figure><img src="/images/hackerspaceseoul/c5iuaxy0envihxzutf3t-p1_page_33_image_0002.webp" alt="" loading="lazy" decoding="async" width="2000" height="1071"></figure>

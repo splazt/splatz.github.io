@@ -1,10 +1,12 @@
 ---
+// GitHub Pages serves one 404.html for every path, so this page carries both languages.
 import Base from '../layouts/Base.astro';
-import { url } from '../lib/url';
+import { href } from '../lib/i18n';
 ---
 <Base title="Not found">
   <section>
     <h1 class="page-title">Page not found</h1>
-    <p>This page moved or no longer exists. Try the <a href={url('/projects')}>projects</a>, the <a href={url('/archive')}>archive</a> or <a href={url('/search')}>search</a>.</p>
+    <p>This page moved or no longer exists. Try the <a href={href('/projects', 'en')}>projects</a>, the <a href={href('/archive', 'en')}>archive</a> or <a href={href('/search', 'en')}>search</a>.</p>
+    <p lang="ko">페이지를 찾을 수 없습니다. <a href={href('/projects', 'ko')}>프로젝트</a>, <a href={href('/archive', 'ko')}>아카이브</a>, <a href={href('/search', 'ko')}>검색</a>을 이용해 보세요.</p>
   </section>
 </Base>

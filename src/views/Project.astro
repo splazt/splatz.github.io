@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { projectPath, projectText, type Project } from '../lib/projects';
+import { t, href, categoryLabel, formatMonth, type Lang } from '../lib/i18n';
+
+interface Props { project: Project; newer?: Project; older?: Project; lang: Lang }
+const { project, newer, older, lang } = Astro.props;
+const { date, categories, cover } = project.data;
+const { title, excerpt, ko } = await projectText(project, lang);
+// Korean page without an index.ko.md shows the English text with a note.
+const fallback = lang === 'ko' && !ko;
+const { Content } = await render(ko ?? project);
+const og = cover ? (await getImage({ src: cover, width: 1200, format: 'jpg' })).src : undefined;
+const newerTitle = newer && (await projectText(newer, lang)).title;
+const olderTitle = older && (await projectText(older, lang)).title;
+---
+<Base title={title} description={excerpt} image={og} current="projects" lang={lang}>
+  <article class="project" data-pagefind-body>
+    <header class="project-head">
+      <p class="project-meta">
+        {categories.map((c) => <a href={href(`/projects/category/${c}`, lang)}>{categoryLabel(c, lang)}</a>)}
+        <time datetime={date.toISOString()} data-pagefind-meta="date">{formatMonth(date, lang)}</time>
+      </p>
+      <h1>{title}</h1>
+      {fallback && <p class="lang-note">{t(lang).onlyInOther}</p>}
+    </header>
+    <div class="prose" lang={fallback ? 'en' : undefined}>
+      <Content />
+    </div>
+  </article>
+  <nav class="pager" aria-label={t(lang).morePager}>
+    {newer ? <a href={href(projectPath(newer), lang)} rel="prev"><span>{t(lang).newer}</span>{newerTitle}</a> : <span />}
+    {older ? <a href={href(projectPath(older), lang)} rel="next" class="next"><span>{t(lang).older}</span>{olderTitle}</a> : <span />}
+  </nav>
+</Base>

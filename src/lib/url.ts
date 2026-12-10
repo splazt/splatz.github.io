@@ -6,9 +6,4 @@ export function url(path = '/'): string {
 }
 
 export const CATEGORIES = ['Art', 'Research', 'Design', 'Infographics'] as const;
-export const CATEGORY_LABEL: Record<string, string> = {
-  Art: 'Art',
-  Research: 'Research',
-  Design: 'Design & Dev',
-  Infographics: 'Infographics',
-};
+// Labels per language: categoryLabel() in ./i18n.ts
