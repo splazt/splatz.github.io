@@ -16,6 +16,8 @@ src/styles/global.css                  all styling
 scrape/                                one-off Squarespace migration scripts (kept for reference)
 ```
 
+Backlog: `tasks.md`. Working notes for Claude: `CLAUDE.md`.
+
 ## Updating exhibitions
 
 - **CV** (About page only — the home page shows work, not exhibitions): edit `src/content/pages/about.md` (section with `id="exhibitions"`).

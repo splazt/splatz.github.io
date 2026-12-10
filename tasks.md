@@ -1,4 +1,7 @@
-# TODO
+# Tasks (cumulative)
+
+Backlog and record of finished milestones. Update only when a milestone is reached.
+Day-to-day work goes in `current_task.md`.
 
 ## Go live for real (cronopioz.com)
 
@@ -6,8 +9,8 @@ The site is currently **hidden from search engines** on purpose: every page has
 `<meta name="robots" content="noindex, nofollow">` and `sitemap.xml` is empty.
 This switches off automatically once the repository variable `SITE_URL` is set (see `.github/workflows/deploy.yml`).
 
-- [ ] Transfer `blhuillier/cronopioz` → `splazt` (Settings → Danger zone → Transfer ownership); Sung accepts.
-- [ ] Sung renames the repo to `splazt.github.io` and re-adds Benjamin as collaborator.
+- [x] Transfer `blhuillier/cronopioz` → `splazt`; Benjamin has push access.
+- [ ] Fix repo name typo: currently `splatz.github.io`, must be `splazt.github.io` for the user site; then `git remote set-url origin https://github.com/splazt/splazt.github.io.git`.
 - [ ] Settings → Pages → Source: **GitHub Actions** (re-check after the transfer).
 - [ ] Repo → Settings → Secrets and variables → Actions → **Variables**:
   - `SITE_URL` = `https://cronopioz.com`  ← **this removes the noindex** and fills the sitemap
@@ -39,3 +42,14 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 ## Housekeeping
 
 - [ ] Delete `_to_delete/` (leftovers, git-ignored).
+
+## Design
+
+- [ ] Add Korean content (font stack is ready: Pretendard + per-OS Korean fallbacks, `word-break: keep-all`).
+
+## Done (milestones)
+
+- 2026-10-10 — Migrated cronopioz.com from Squarespace to Astro; test site hidden from search engines; 2025–26 shows and Martian Gardener works added.
+- 2026-12-10 — The Latent Room project + Yeonsinnae residency added.
+- 2026-12-10 — Pretendard sans replaces serif; home opens straight on featured work (no intro text, no exhibitions); exhibitions live only in the About CV. Pushed to `draft`.
+- 2026-12-10 — CLAUDE.md + working-notes files (state, tasks, current_state, current_task).
