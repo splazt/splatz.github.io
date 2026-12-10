@@ -29,6 +29,8 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 
 - [ ] Injury Atlas: The Dossiers — new project page (needs images + text from Sung).
 - [ ] Martian Gardener images are extracted from the portfolio PDF (~1900 px) — replace with original files.
+- [ ] The Latent Room images are crops of Instagram screenshots (~900 px) — replace with originals; add participants/credits if wanted.
+- [ ] Spring Summer Residency Yeonsinnae: add residency period + open studio/exhibition when known (`src/data/exhibitions.ts`, About).
 - [ ] Confirm with Sung: Felt Seams role (curator/artist?), Iași dates, Bogotá and Breeze 2026 details.
 - [ ] Master's thesis PDF (`/s/Sungthesis_finalv.pdf`) was a dead link on Squarespace — add to `public/files/` and fix the link in `src/content/projects/mastersthesis/index.md`.
 - [ ] `public/files/02__.pdf` is a 2016 ARKO policy report — keep or remove?

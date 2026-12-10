@@ -7,12 +7,18 @@ export interface Show {
   when: string;          // display date, e.g. "May – Jun 2026"
   title: string;
   where: string;
-  kind?: 'solo' | 'group' | 'art fair' | 'curated';
+  kind?: 'solo' | 'group' | 'art fair' | 'curated' | 'residency';
   project?: string;      // links to /projects/<project>
   url?: string;          // external link (venue / press)
 }
 
 export const exhibitions: Show[] = [
+  {
+    when: 'Selected Oct 2026',
+    title: 'Spring Summer Residency Yeonsinnae (봄 여름 레지던시 연신내)',
+    where: 'Spring Summer Autumn Seoul (봄여름가을서울), Episode 2, Seoul, KR',
+    kind: 'residency',
+  },
   {
     when: 'May – Oct 2026',
     title: 'Common Grounds: Networks of Practice',

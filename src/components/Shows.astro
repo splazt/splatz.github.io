@@ -4,7 +4,7 @@ import { url } from '../lib/url';
 interface Props { limit?: number }
 const { limit } = Astro.props;
 const list = limit ? exhibitions.slice(0, limit) : exhibitions;
-const label = { curated: 'curator / artist', solo: 'solo', 'art fair': 'art fair', group: '' } as const;
+const label = { curated: 'curator / artist', solo: 'solo', 'art fair': 'art fair', group: '', residency: 'residency' } as const;
 ---
 <ul class="shows">
   {list.map((s) => {
