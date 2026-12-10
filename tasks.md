@@ -22,7 +22,7 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - [ ] Re-run the deploy workflow, then check on the live site:
   - page source has **no** `<meta name="robots" content="noindex`
   - `https://cronopioz.com/robots.txt` lists the sitemap
-  - `https://cronopioz.com/sitemap.xml` lists ~55 URLs
+  - `https://cronopioz.com/sitemap.xml` lists every page, EN + KO (32 projects since 2026-12-10)
   - old links still work (e.g. `/projects/chimera`, `/projects/2017/12/7/ai-docent`, `/aboutsung`)
 - [ ] Google Search Console: add `cronopioz.com`, submit `sitemap.xml`.
 - [ ] Only then cancel Squarespace (transfer the domain out first if it is registered there).
