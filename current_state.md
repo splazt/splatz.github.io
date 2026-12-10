@@ -8,4 +8,5 @@ _Updated 2026-12-10._
 - Site still noindexed (no `SITE_URL` repo variable).
 - Bilingual: `/ko/` mirrors every page; all 48 projects + About have Korean texts (Claude drafts, terms reviewed by Sung).
 - Local Node is 18; build needs ≥ 22.12 (ran it via `npx -y node@22`).
+- About page (EN/KO) updated 2026-12-10 from the 2027 TEMI portfolio bio, the TEMI 입주신청서 CV and the Doksan CV: committed on `draft`, not pushed yet.
 - Build passes.
