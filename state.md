@@ -36,3 +36,17 @@ context is needed. Current snapshot: `current_state.md`.
 - Fact fixes: Muru fair is "Glocal Content Fair 2015" (EN + KO); Korean pages give the 2011
   venue as W 호텔 워커힐 (EN still says Sheraton Grande Walkerhill).
 - UI label: category Research = 연구 (was 리서치).
+
+## 2026-12-10 — About CV, Korean names from Sung's own documents
+- About (EN/KO): bio replaced with the wording in the 2027 TEMI portfolio; KO 주요 전시 follows the
+  TEMI 입주신청서; other CV sections from the Doksan CV (`SungPortfolio_1121_doksan_v3.pdf` pp.38–40).
+  New: 2027 shows, Red Arrow, 2011 Artist Lab residency, 2026 selections, press section, workshops.
+  Exhibitions now list the year on every line, like the other sections.
+- Fact fixes: Verdant Echoes is a two-person show (About + Martian Gardener page, EN/KO); Buddha in the
+  Heart was at 국립광주과학관; Biomimetic Kinetic Orchestra is 2011; Living Photography was shown at
+  both W Seoul Walkerhill and Hackerspace Seoul; IRP = Independent Research Project, Space Hyeong.
+  2005/2007 student shows kept on purpose.
+- Decision: Korean copy uses Sung's own Korean wording (CV, portfolio, applications) wherever it exists;
+  Claude translates only the rest. Applied to 15 project titles (화성 정원사 프로젝트, 소리빛, 이상한 나라의 무루 …;
+  테레민 → 세레민) and to the Martian Gardener page texts and work titles.
+- Pushed to `draft` (`ec7380c`). Not yet merged to `main`.

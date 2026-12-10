@@ -54,6 +54,8 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - [x] Korean texts: About page (`about.ko.md`) and each project (`index.ko.md`) (2026-12-10).
 - [ ] Fix the event name "2011 과학창의 연차대회" (Maemying KO) / "과학창의 컨퍼런스" (About KO); Sung knows the real name.
 - [ ] English pages still say "Sheraton Grande Walkerhill" (Maemying + About ×2); change to W Seoul Walkerhill if that was the venue, as on the KO pages.
+- [ ] Other KO project pages covered by Sung's portfolio (Living Photography, 소리빛, 매밍, 한국의 옛 하늘을 다시 보다 …): switch descriptions to her own Korean wording.
+- [ ] Lichenish (*the martian gardener project, part ii*, portfolio pp.4–7): add as a section or its own page.
 - [ ] Graphic for Average Dissertation Length says "Digital Convervancy" (should be Conservancy); fix in the image if wanted.
 - [ ] Korean UI labels: 리서치 → 연구 done. Still to decide: nav "소개" (Claude suggests 프로필; 어바웃 looks awkward).
 
@@ -65,3 +67,4 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - 2026-12-10 — CLAUDE.md + working-notes files (state, tasks, current_state, current_task).
 - 2026-12-10 — Bilingual site: KR / EN switch, Korean routes under `/ko/` with English fallback; The Latent Room split into EN + KO.
 - 2026-12-10 — Korean texts for all 48 projects + About; open terms reviewed with Sung.
+- 2026-12-10 — About CV updated from Sung's latest CV/portfolio (EN/KO); Korean project names and Martian Gardener texts from her own documents. Pushed to `draft`.
