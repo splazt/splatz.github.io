@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "Gaia+ VR 인터랙티브 시각화 및 플라이스루"
+title: "가이아+ VR"
 excerpt: "2016 - 2018. Gaia의 첫 공개 데이터(DR1)로 우리 은하의 별 200만 개를 담은 최초의 완전 몰입형 3D 데이터 시각화이자 VR 경험."
 ---
 

@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "DDP 소리별 프로젝트"
+title: "소리별"
 excerpt: "2013 - 2014 / DDP 상설 전시. 아이들의 목소리에 반응하는 인터랙티브 구체. 노래로 별을 깨우고, 색칠하고, 생명체로 채운다."
 ---
 

@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "Maemying/Tymbaling"
+title: "매밍(Tymbaling)"
 excerpt: "2011 - 2012 / Zachary G. Fraser와 협업. 매미가 소리를 내는 복잡한 메커니즘을 재현하려는 시도에서 출발해, 묘한 정서를 불러일으키는 사운드스케이프로 발전한 작업."
 ---
 

@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "AR 스마트 도슨트 서비스"
+title: "지능형 도슨트"
 excerpt: "2017 - 2018 문화체육관광부 R&D 과제. 인터랙션 연구 및 프로토타이핑 (연구책임자: Kyubin Lee, GIST), 한국문화기술연구소(KCT)"
 ---
 

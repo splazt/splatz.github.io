@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "Living (Bacteria) Photography"
+title: "박테리아를 이용한 살아있는 사진"
 excerpt: "2012 - 2013 / 해커스페이스 서울 프로젝트. 한국과학창의재단(KOFAC) 지원. 과학팀: S. Yoon(책임연구원), D. Mikesell(총괄 해커 겸 디렉터), Z. Fraser(구조 엔지니어)…"
 ---
 

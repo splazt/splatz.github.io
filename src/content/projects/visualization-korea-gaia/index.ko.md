@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "Rediscovering Korea's Ancient Skies in VR"
+title: "한국의 옛 하늘을 다시 보다"
 excerpt: "우리 은하와 한국 전통 별자리를 담은 VR 인터랙티브 3D 지도. 2017 - 2019, Benjamin L'Huillier와 협업. 한국문화기술연구소(KCT), 한국천문연구원(KASI)."
 ---
 

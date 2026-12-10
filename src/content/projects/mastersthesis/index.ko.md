@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "동역학 기반 몰입형 자유 형상 모델링"
+title: "확장된 제스처로 그리는 공간"
 excerpt: "2014 - 2015 · 석사 학위 논문. VR과 AR 기술로 몸의 힘을 확장해, 현실 세계에서는 불가능한 방식으로 조형적 형태를 만드는 방법을 탐구했다."
 ---
 

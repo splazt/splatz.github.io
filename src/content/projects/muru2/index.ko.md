@@ -1,6 +1,6 @@
 ---
 # Korean version. Date, categories, cover and featured order come from index.md.
-title: "Muru II: 양림동 마을 투어"
+title: "이상한 나라의 무루 II: 양림동 마을 투어"
 excerpt: "2015 - 2016 / 한국문화기술연구소. 광주 양림동의 기독교 순례지를 Muru와 함께 둘러보는 인터랙티브 VR 영상 투어."
 ---
 
