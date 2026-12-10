@@ -74,3 +74,4 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - 2026-12-10 — Project cards show title + year only. Pushed to `draft`.
 - 2026-12-10 — Pruned projects 48 → 32: Infographics category and 16 pages removed (backups in `../backup/`); Korean World Star kept.
 - 2026-12-10 — Archive page removed; nav is Featured / Projects / About (backup in `../backup/`).
+- 2026-12-10 — `draft` merged into `main` (local; push to deploy).

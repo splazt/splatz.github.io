@@ -2,9 +2,9 @@
 
 _Updated 2026-12-10._
 
-- Branch `draft` on `origin` = `https://github.com/splazt/splatz.github.io.git`. Working tree clean;
-  **3 local commits not pushed** (project pruning, Archive removal, these notes). Sung pushes.
-- `draft` not merged to `main` → live site doesn't have the Pretendard/home/bilingual/pruning changes yet.
+- `origin` = `https://github.com/splazt/splatz.github.io.git`. `draft` merged into `main` locally
+  (fast-forward, 2026-12-10); `main` and `draft` are identical. **Neither is pushed yet**: pushing
+  `main` deploys the live site with the Pretendard/home/bilingual/pruning changes. Sung pushes.
 - Repo name has a typo (`splatz` vs `splazt`); blocks the `splazt.github.io` user site and the custom domain.
 - Site still noindexed (no `SITE_URL` repo variable).
 - 32 projects (Art 17 / Research 16 / Design 10). Categories: Art, Research, Design (Infographics removed).
