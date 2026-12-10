@@ -9,7 +9,7 @@ const projects = defineCollection({
     z.object({
       title: z.string(),
       date: z.coerce.date(),
-      categories: z.array(z.enum(['Art', 'Research', 'Design', 'Infographics'])).default([]),
+      categories: z.array(z.enum(['Art', 'Research', 'Design'])).default([]),
       tags: z.array(z.string()).default([]),
       featured: z.boolean().default(false),
       featuredOrder: z.number().optional(),

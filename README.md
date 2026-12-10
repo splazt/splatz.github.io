@@ -48,7 +48,7 @@ Create `src/content/projects/my-project/index.md`:
 ---
 title: "My Project"
 date: 2026-11-01
-categories: ["Art", "Research"]     # Art | Research | Design | Infographics
+categories: ["Art", "Research"]     # Art | Research | Design
 featured: true                      # show on the home page
 featuredOrder: 0                    # position on the home page (0 = first)
 excerpt: "One or two sentences for cards, search and social previews."

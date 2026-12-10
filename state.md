@@ -56,3 +56,14 @@ context is needed. Current snapshot: `current_state.md`.
   Design & Dev / Infographics) removed from cards: they repeated the Projects filters and boxed the
   work into types. Categories remain in the filter buttons and on each project page.
 - Pushed to `draft` (`968d774`). Not yet merged to `main`.
+
+## 2026-12-10 — Pruned projects (48 → 32)
+- Decision: removed 16 project pages (EN + KO) and their images.
+  - All 8 Infographics: abandonedpets, alcohol, average-dissertation-length, lifeexpectancykorea,
+    nkminerals, northsouthkorea, smoking, sung-bikes. The `Infographics` category is gone too
+    (CATEGORIES, content schema enum, i18n labels, README); filters are now Art / Research / Design.
+  - 8 others: 100-deadliest-plane-crashes, taxi-ad-hanbit-medical-center, agentfruitflies,
+    procreationcycle, infinity-sketch, recursion, kintexsigns, dahal-identity.
+- Kept on purpose: korea-world-star-series (Seoul Arts Center campaign; Sung decided to keep it).
+- Backups outside the repo, each with a README on restoring: `../backup/infographics-2026-12-10/`,
+  `../backup/projects-2026-12-10/`. Old URLs of removed pages now 404.

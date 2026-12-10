@@ -5,5 +5,5 @@ export function url(path = '/'): string {
   return `${base}${p}` || '/';
 }
 
-export const CATEGORIES = ['Art', 'Research', 'Design', 'Infographics'] as const;
+export const CATEGORIES = ['Art', 'Research', 'Design'] as const;
 // Labels per language: categoryLabel() in ./i18n.ts

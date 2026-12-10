@@ -59,7 +59,7 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - [ ] Other KO project pages covered by Sung's portfolio (Living Photography, 소리빛, 매밍, 한국의 옛 하늘을 다시 보다 …): switch descriptions to her own Korean wording.
 - [ ] Lichenish (*the martian gardener project, part ii*, portfolio pp.4–7): add as a section or its own page.
 - [ ] Martian Gardener: page and portfolio differ on 화성의 형상들 size (270 × 120 vs each 50 × 50 cm), 돌봄의 잔흔 dates (2024–2025 vs 2024–) and Bioconstruct sizes (28 vs 27.9 cm); confirm with Sung.
-- [ ] Graphic for Average Dissertation Length says "Digital Convervancy" (should be Conservancy); fix in the image if wanted.
+- [x] Graphic for Average Dissertation Length says "Digital Convervancy" — moot: page removed (2026-12-10).
 - [ ] Korean UI labels: 리서치 → 연구 done. Still to decide: nav "소개" (Claude suggests 프로필; 어바웃 looks awkward).
 
 ## Done (milestones)
@@ -72,3 +72,4 @@ This switches off automatically once the repository variable `SITE_URL` is set (
 - 2026-12-10 — Korean texts for all 48 projects + About; open terms reviewed with Sung.
 - 2026-12-10 — About CV updated from Sung's latest CV/portfolio (EN/KO); Korean project names and Martian Gardener texts from her own documents. Pushed to `draft`.
 - 2026-12-10 — Project cards show title + year only. Pushed to `draft`.
+- 2026-12-10 — Pruned projects 48 → 32: Infographics category and 16 pages removed (backups in `../backup/`); Korean World Star kept.
