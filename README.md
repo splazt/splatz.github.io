@@ -13,7 +13,7 @@ public/files/                          PDFs (papers, portfolio)
 src/content/projects/<slug>/index.ko.md optional Korean version of a project (see "Korean pages")
 src/content/pages/about.ko.md          optional Korean About page
 src/views/                             page bodies, shared by both languages
-src/pages/                             routes: / , /projects, /projects/category/<Cat>, /projects/<permalink>, /archive, /about, /search
+src/pages/                             routes: / , /projects, /projects/category/<Cat>, /projects/<permalink>, /about, /search
 src/pages/ko/                          the same routes in Korean under /ko/
 src/lib/i18n.ts                        UI strings (nav, labels, categories) in English and Korean
 src/styles/global.css                  all styling

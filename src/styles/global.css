@@ -97,15 +97,6 @@ a:hover { color: var(--accent); }
 .filters a:hover { color: var(--fg); border-color: var(--fg); }
 .filters a[aria-current="page"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
 
-/* ---------- archive ---------- */
-.archive section { display: grid; grid-template-columns: 110px 1fr; gap: 0 24px; border-top: 1px solid var(--line); padding: 18px 0; }
-.archive h2 { font: 500 1.3rem/1.4 var(--sans); margin: 0; color: var(--muted); }
-.archive ul { list-style: none; margin: 0; padding: 0; }
-.archive li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; padding: 5px 0; }
-.archive li a { text-decoration: none; font-size: 1.1rem; }
-.archive li span { color: var(--muted); font-size: 0.82rem; letter-spacing: 0.04em; }
-@media (max-width: 600px) { .archive section { grid-template-columns: 1fr; } }
-
 /* ---------- project page ---------- */
 .project-head { max-width: var(--prose); margin: 16px auto 40px; text-align: center; }
 .project-head h1 { font: 600 clamp(2rem, 5vw, 3.2rem)/1.1 var(--sans); letter-spacing: -0.04em; margin: 10px 0 0; }

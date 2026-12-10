@@ -8,7 +8,7 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
-  current?: 'featured' | 'projects' | 'archive' | 'about' | 'search';
+  current?: 'featured' | 'projects' | 'about' | 'search';
   /** Defaults to the language of the URL (/ko/… = Korean). */
   lang?: Lang;
 }
@@ -25,7 +25,6 @@ const alternates = { en: new URL(href(path, 'en'), Astro.site), ko: new URL(href
 const nav = [
   { key: 'featured', href: '/' },
   { key: 'projects', href: '/projects' },
-  { key: 'archive', href: '/archive' },
   { key: 'about', href: '/about' },
 ] as const;
 ---

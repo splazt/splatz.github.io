@@ -67,3 +67,10 @@ context is needed. Current snapshot: `current_state.md`.
 - Kept on purpose: korea-world-star-series (Seoul Arts Center campaign; Sung decided to keep it).
 - Backups outside the repo, each with a README on restoring: `../backup/infographics-2026-12-10/`,
   `../backup/projects-2026-12-10/`. Old URLs of removed pages now 404.
+
+## 2026-12-10 — Archive page removed
+- Decision: dropped `/archive` and `/ko/archive` (year-by-year text list of projects). With 32 projects
+  the Projects grid already shows every title + year, so the page repeated it. Nav is now
+  Featured / Projects / About (+ search). Also removed from sitemap, 404 page, i18n, CSS, README.
+- Backup outside the repo, with a README listing every line to restore: `../backup/archive-page-2026-12-10/`.
+  Old `/archive` links now 404.

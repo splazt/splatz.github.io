@@ -12,7 +12,6 @@ export const GET: APIRoute = async ({ site }) => {
     : [
         { path: '/', lastmod: undefined as string | undefined },
         { path: '/projects/', lastmod: undefined },
-        { path: '/archive/', lastmod: undefined },
         { path: '/about/', lastmod: undefined },
         ...CATEGORIES.map((c) => ({ path: `/projects/category/${c}/`, lastmod: undefined })),
         ...projects.map((p) => ({ path: `${projectPath(p)}/`, lastmod: p.data.date.toISOString().slice(0, 10) })),

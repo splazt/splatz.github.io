@@ -6,7 +6,7 @@ export type Lang = (typeof LANGS)[number];
 
 export const ui = {
   en: {
-    nav: { featured: 'Featured', projects: 'Projects', archive: 'Archive', about: 'About', search: 'Search' },
+    nav: { featured: 'Featured', projects: 'Projects', about: 'About', search: 'Search' },
     skip: 'Skip to content',
     mainNav: 'Main',
     description: 'Art, research and design by Sung-A Jang — immersive media, interactive sculpture, bio-art and data visualization.',
@@ -23,7 +23,7 @@ export const ui = {
     categories: { Art: 'Art', Research: 'Research', Design: 'Design & Dev' },
   },
   ko: {
-    nav: { featured: '주요 작업', projects: '프로젝트', archive: '아카이브', about: '소개', search: '검색' },
+    nav: { featured: '주요 작업', projects: '프로젝트', about: '소개', search: '검색' },
     skip: '본문 바로가기',
     mainNav: '주 메뉴',
     description: '장성아의 예술, 연구, 디자인 — 몰입형 미디어, 인터랙티브 조각, 바이오아트, 데이터 시각화.',
