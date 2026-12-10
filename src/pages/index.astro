@@ -1,23 +1,58 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ProjectGrid from '../components/ProjectGrid.astro';
 import Shows from '../components/Shows.astro';
-import { featuredProjects } from '../lib/projects';
+import { featuredProjects, projectPath } from '../lib/projects';
 import { url } from '../lib/url';
-const projects = await featuredProjects();
+const [lead, ...projects] = await featuredProjects();
 ---
 <Base current="featured">
-  <section class="intro">
-    <p class="lede">
-      Sung is an artist-researcher materializing fractures of control at the seams of body, technology, and nature.
-    </p>
-    <p class="sub"><a href={url('/about')}>About</a> · <a href={url('/projects')}>All projects</a></p>
+  <section class:list={['home-hero', { 'has-lead': lead }]} aria-labelledby="artist-name">
+    <div class="home-intro">
+      <p class="eyebrow">Artist &amp; researcher</p>
+      <h1 id="artist-name">Sung-A <br />Jang</h1>
+      <p class="home-statement">I work at the seams of body, technology, and nature, giving fractures of control a tactile form.</p>
+      <a class="text-link" href="#selected-work">Selected work <span aria-hidden="true">↓</span></a>
+    </div>
+    {lead && (
+      <a class="lead-work" href={url(projectPath(lead))}>
+        {lead.data.cover && (
+          <div class="lead-media">
+            <Image
+              src={lead.data.cover}
+              widths={[480, 720, 1008]}
+              sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1512px) 60vw, 905px"
+              alt=""
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+        )}
+        <div class="lead-caption">
+          <span>
+            <span class="lead-title">{lead.data.title}</span>
+            <time class="eyebrow" datetime={String(lead.data.date.getUTCFullYear())}>{lead.data.date.getUTCFullYear()}</time>
+          </span>
+          <span class="lead-arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    )}
   </section>
-  <div class="section-head">
-    <h2 class="section-title">Recent exhibitions</h2>
-    <a href={url('/about#exhibitions')}>Full CV →</a>
-  </div>
-  <Shows limit={5} />
-  <h2 class="section-title">Featured</h2>
-  <ProjectGrid projects={projects} />
+
+  <section id="selected-work" class="home-section" aria-labelledby="selected-heading">
+    <div class="home-section-head">
+      <h2 id="selected-heading">Selected work</h2>
+      <a class="text-link" href={url('/projects')}>All projects <span aria-hidden="true">↗</span></a>
+    </div>
+    <ProjectGrid projects={projects} editorial />
+  </section>
+
+  <section class="home-section" aria-labelledby="exhibitions-heading">
+    <div class="home-section-head">
+      <h2 id="exhibitions-heading">Recent exhibitions</h2>
+      <a class="text-link" href={url('/about#exhibitions')}>Exhibition history <span aria-hidden="true">↗</span></a>
+    </div>
+    <Shows limit={5} />
+  </section>
 </Base>
