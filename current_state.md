@@ -10,4 +10,5 @@ _Updated 2026-12-10._
 - Local Node is 18; build needs ≥ 22.12 (ran it via `npx -y node@22`).
 - About page (EN/KO) updated 2026-12-10 from the 2027 TEMI portfolio bio, the TEMI 입주신청서 CV and the Doksan CV: committed on `draft`, not pushed yet.
 - KO project titles use the Korean names in Sung's CV (15 projects incl. muru2, 세레민 spelling; About demos line): committed on `draft`, not pushed.
+- KO Martian Gardener page now uses Sung's Korean portfolio texts and work titles: committed on `draft`, not pushed. Checker DIFF on it is expected (paragraph counts follow the portfolio).
 - Build passes.
