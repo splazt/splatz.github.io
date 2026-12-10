@@ -50,3 +50,9 @@ context is needed. Current snapshot: `current_state.md`.
   Claude translates only the rest. Applied to 15 project titles (화성 정원사 프로젝트, 소리빛, 이상한 나라의 무루 …;
   테레민 → 세레민) and to the Martian Gardener page texts and work titles.
 - Pushed to `draft` (`ec7380c`). Not yet merged to `main`.
+
+## 2026-12-10 — Project cards
+- Decision: thumbnails show only the title (left) and year (right). Category labels (Art / Research /
+  Design & Dev / Infographics) removed from cards: they repeated the Projects filters and boxed the
+  work into types. Categories remain in the filter buttons and on each project page.
+- Pushed to `draft` (`968d774`). Not yet merged to `main`.
